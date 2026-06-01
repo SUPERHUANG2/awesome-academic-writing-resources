@@ -18,6 +18,7 @@ The most comprehensive, logic-based phrase bank for academic writing.
 ## 📖 Reference Managers
 *   **[Zotero](https://www.zotero.org/ )** - A free, easy-to-use tool to help you collect, organize, cite, and share research.
 *   **[Mendeley](https://www.mendeley.com/ )** - For managing and sharing research papers and generating bibliographies.
+*   **[Citely](https://citely.ai/ )** - AI citation checker and academic source finder for verifying references and claims.
 
 ## ✍️ Writing Communities
 *   **[Quora - Academic Writing](https://www.quora.com/topic/Academic-Writing )** - A place to ask questions and share knowledge about academic standards.
