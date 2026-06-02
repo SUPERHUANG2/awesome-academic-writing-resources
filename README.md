@@ -11,6 +11,11 @@ The most comprehensive, logic-based phrase bank for academic writing.
 
 ---
 
+## 🧬 Academic Figure Tools
+*   **[FigPad](https://figpad.ai/)** - An AI workspace for creating scientific figures for papers and presentations from prompts, sketches, or reference images, with editable SVG/PPTX export.
+
+---
+
 ## 📚 Essential Guides
 *   **[How to Master Academic Writing: The Power of Sentence Starters](https://medium.com/@danhuang.me/how-to-master-academic-writing-the-power-of-sentence-starters-082c12357a26 )** - A deep dive into using writing scaffolding to improve your flow.
 *   **[OER Commons Resource](https://oercommons.org/courses/free-academic-sentence-starters-generator )** - Official educational resource listing.
